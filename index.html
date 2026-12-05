@@ -2,117 +2,190 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Valeria Garduño – Mechatronics Engineer</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
-<!-- Estilos en style.css -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Valeria Garduño Mercado — Mechatronics Engineering student seeking a software engineering internship. Python, C#, machine learning, test automation and embedded systems.">
+<meta name="theme-color" content="#f5f4ef">
+<title>Valeria Garduño Mercado — Software, ML &amp; Embedded Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f4ef;--ink:#171918;--muted:#626862;--line:#d9dbd4;--accent:#d95735;--accent2:#263fbb;--soft:#e9ebe3;--mono:"DM Mono",monospace;--sans:"Manrope",Arial,sans-serif;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:#e9c5b8;color:var(--ink)}
+.wrap{width:min(var(--max),90vw);margin:auto}.mono{font:11px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+header{position:sticky;top:0;z-index:50;background:rgba(245,244,239,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:800;font-size:17px;letter-spacing:-.07em}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:30px;align-items:center}.navlinks a{font:10px var(--mono);text-transform:uppercase;color:#454a45;transition:color .2s}.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--ink);padding:11px 15px;font:10px var(--mono);text-transform:uppercase;transition:.2s}.nav-cta:hover{background:var(--ink);color:white}
+.menu-btn{display:none;background:none;border:0;font-size:22px}
+.hero{min-height:calc(100svh - 72px);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:5vw;padding:76px 0 90px;position:relative}
+.hero-kicker{display:flex;align-items:center;gap:10px;margin-bottom:28px}.status{width:7px;height:7px;border-radius:50%;background:#4f9a5b;box-shadow:0 0 0 4px #4f9a5b20}
+h1{font-size:clamp(54px,7.5vw,100px);line-height:.98;letter-spacing:-.085em;margin:0 0 25px;font-weight:800;max-width:720px}
+h1 .accent{color:var(--accent)}
+.hero-lead{font-size:clamp(17px,1.8vw,22px);line-height:1.55;max-width:610px;margin:0 0 18px;font-weight:600;letter-spacing:-.025em}
+.hero-sub{font-size:14px;line-height:1.8;color:var(--muted);max-width:550px;margin:0 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 18px;border:1px solid var(--ink);font:11px var(--mono);text-transform:uppercase;transition:transform .2s,background .2s,color .2s}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translateY(-3px)}.btn.secondary:hover{background:var(--soft)}
+.hero-note{margin-top:42px;display:flex;gap:28px;flex-wrap:wrap}
+.hero-note span{font:10px var(--mono);text-transform:uppercase;color:var(--muted)}
+.hero-visual{min-height:490px;position:relative;display:grid;place-items:center}
+.visual-frame{width:min(100%,470px);aspect-ratio:1/1.05;background:#e8e9e2;border:1px solid var(--line);position:relative;overflow:hidden}
+.visual-top{position:absolute;top:17px;left:18px;right:18px;display:flex;justify-content:space-between}
+.circuit{position:absolute;inset:12% 8%;width:84%;height:76%}
+.visual-caption{position:absolute;bottom:18px;left:18px;font:10px var(--mono);text-transform:uppercase}
+.float-chip{position:absolute;background:var(--accent);color:white;padding:13px 16px;font:10px var(--mono);text-transform:uppercase;box-shadow:5px 5px 0 var(--ink);animation:float 5s ease-in-out infinite}
+.chip-a{top:17%;right:-2%}.chip-b{bottom:16%;left:-4%;background:var(--accent2);animation-delay:-2s}
+.scroll{position:absolute;bottom:25px;left:0;display:flex;align-items:center;gap:12px}
+.scroll:before{content:"";width:42px;height:1px;background:var(--accent)}
+section{padding:105px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:52px;gap:20px}
+.section-head h2{font-size:clamp(38px,5vw,62px);line-height:1;letter-spacing:-.07em;margin:0;font-weight:800}
+.section-head p{max-width:330px;margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9vw}
+.about-statement{font-size:clamp(25px,3vw,39px);font-weight:700;line-height:1.3;letter-spacing:-.055em;margin:0}
+.about-statement em{font-style:normal;color:var(--accent)}
+.about-text{font-size:14px;line-height:1.9;color:var(--muted);margin:0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin-top:48px}
+.fact{padding:20px 22px;border-right:1px solid var(--line)}.fact:last-child{border:0}.fact strong{display:block;font-size:20px;letter-spacing:-.05em;margin-bottom:7px}.fact span{font:10px var(--mono);text-transform:uppercase;color:var(--muted)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.skill{padding:25px 24px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:160px;transition:background .25s}.skill:hover{background:var(--soft)}
+.skill .n{font:10px var(--mono);color:var(--accent)}.skill h3{font-size:18px;letter-spacing:-.04em;margin:26px 0 9px}.skill p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.project-list{display:grid;gap:18px}
+.project{display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid var(--line);background:#faf9f5;min-height:340px;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-4px);border-color:#aeb2a8}
+.project-visual{position:relative;min-height:300px;background:#e7e9e2;display:grid;place-items:center;overflow:hidden}
+.project:nth-child(2) .project-visual{background:#e9e4e0}.project:nth-child(3) .project-visual{background:#e5e8ed}
+.visual-tag{position:absolute;top:17px;left:18px;font:10px var(--mono);text-transform:uppercase;color:var(--muted)}
+.project-visual svg{width:80%;max-width:330px;height:auto}.project-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.visual-tag{z-index:1;background:#f5f4efcc;padding:4px 7px}
+.project-content{padding:30px 34px;display:flex;flex-direction:column}
+.project-meta{display:flex;justify-content:space-between;gap:10px;font:10px var(--mono);text-transform:uppercase;color:var(--muted)}
+.project h3{font-size:clamp(24px,3vw,34px);line-height:1.08;letter-spacing:-.06em;margin:27px 0 14px}
+.project-content>p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 20px}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 22px}
+.case{border-top:1px solid var(--line);padding-top:10px}.case b{display:block;font:10px var(--mono);text-transform:uppercase;margin-bottom:6px}.case span{font-size:11px;line-height:1.6;color:var(--muted)}
+.tools{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tools span{border:1px solid var(--line);padding:6px 9px;font:9px var(--mono);text-transform:uppercase}
+.result{display:inline-flex;align-self:flex-start;margin-top:17px;background:#e6eadb;padding:8px 10px;font:10px var(--mono);text-transform:uppercase}a.result{border:1px solid var(--ink);transition:background .2s,color .2s}a.result:hover{background:var(--ink);color:#fff}
+.experience-grid{display:grid;grid-template-columns:.55fr 1.45fr;gap:8vw}
+.exp-date{font:11px var(--mono);text-transform:uppercase;color:var(--muted)}
+.exp-main{border-top:1px solid var(--ink);padding-top:20px}.exp-main h3{font-size:29px;letter-spacing:-.05em;margin:0 0 8px}.exp-main .place{font:11px var(--mono);color:var(--muted)}
+.exp-main p,.exp-main li{font-size:13px;line-height:1.8;color:var(--muted)}.exp-main ul{padding-left:18px}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:8vw}.edu-title{font-size:clamp(26px,3.5vw,42px);line-height:1.15;letter-spacing:-.06em;font-weight:800}.edu-item{border-top:1px solid var(--line);padding:18px 0}.edu-item small{font:10px var(--mono);text-transform:uppercase;color:var(--muted)}.edu-item strong{display:block;margin:9px 0 4px;font-size:15px}.edu-item p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}
+.contact{background:var(--ink);color:#f5f4ef;border:0}.contact .section-head p{color:#b5bab3}.contact-layout{display:grid;grid-template-columns:1fr .8fr;gap:7vw;align-items:end}.contact-title{font-size:clamp(42px,7vw,84px);line-height:.98;letter-spacing:-.08em;margin:0 0 28px}.contact-title span{color:#e48a6e}.contact-links{display:grid;gap:13px}.contact-links a{font:12px var(--mono);border-bottom:1px solid #ffffff40;padding:0 0 13px;display:flex;justify-content:space-between;gap:10px}.contact-links a:hover{color:#e48a6e}
+footer{padding:22px 0;background:var(--ink);border-top:1px solid #ffffff30;color:#b5bab3}.footer-row{display:flex;justify-content:space-between;gap:20px;font:10px var(--mono);text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.in{opacity:1;transform:none}
+@keyframes float{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-13px) rotate(-2deg)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 80px}.hero-visual{min-height:370px}.visual-frame{width:min(78%,430px)}.hero{gap:15px}.about-grid,.experience-grid,.education-grid,.contact-layout{grid-template-columns:1fr;gap:30px}.skills-grid{grid-template-columns:repeat(2,1fr)}.project{grid-template-columns:1fr}.project-visual{min-height:250px}.section-head{align-items:start;flex-direction:column}.section-head p{max-width:520px}}
+@media(max-width:560px){.wrap{width:88vw}.nav{height:64px}.navlinks{display:none}.menu-btn{display:block}.nav-cta{margin-left:auto;margin-right:15px;padding:9px 10px}.hero{min-height:auto;padding:55px 0 85px}.hero-visual{min-height:320px}.visual-frame{width:83%}h1{font-size:clamp(51px,14vw,76px)}.hero-lead{font-size:17px}.hero-note{gap:14px}.hero-note span{font-size:9px}.section{padding:75px 0}.section-head{margin-bottom:32px}.skills-grid{grid-template-columns:1fr 1fr}.skill{padding:18px 15px;min-height:170px}.skill h3{font-size:16px}.project-content{padding:23px 20px}.project-visual{min-height:220px}.case-grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.fact{border-right:0;border-bottom:1px solid var(--line)}.fact:last-child{border:0}.footer-row{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<div class="wrap">
-<header class="mast">
-<div class="top"><span>Morelia, México</span><span>The Investigation Edition</span><span>Internship 2027</span></div>
-<h1>Valeria Garduño</h1>
-<div class="sub">The personal record of a mechatronics engineer</div>
-<div class="meta"><span id="date"></span><span>•</span><span>Vol. I</span><span>•</span><span>Selected works &amp; notes</span></div>
-</header>
-<nav><span class="brand">Front page</span><div><a href="#work">Work</a><a href="#stack">Skills</a><a class="hire" href="#contact">Contact</a></div></nav>
-
-<div class="head">
-<h2>Mechatronics engineer driven by complex engineering challenges and end-to-end hardware-software systems.</h2>
-</div>
+<header><div class="wrap nav">
+<a class="logo" href="#top">VG<span> /</span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="Valeria_Garduno_Mercado_CV.pdf" download>Download CV ↗</a>
+<button class="menu-btn" aria-label="Go to projects" onclick="document.querySelector('#projects').scrollIntoView({behavior:'smooth'})">☰</button>
+</div></header>
+<main id="top">
+<div class="wrap hero">
 <div>
-<p>Hi! I'm Valeria, a Mechatronics Engineering student who loves turning complex engineering concepts into high-performance technological solutions.</p>
-
-<p>My professional focus centers on embedded systems design, specialization in control systems, robust electronic circuit design, and efficient software development (using C++, Python, and C#) for automation, hardware control, and data acquisition.</p>
-
-<p>I am strongly driven by the automotive industry, a field that fascinates me due to its high standards and continuous innovation. I thoroughly enjoy the full engineering lifecycle, with a keen focus on testing, validation, and quality assurance for firmware and electronic systems—ensuring every solution operates with maximum precision and reliability.</p>
-
-<p>I am always looking to collaborate on challenging projects that push the boundaries of engineering and vehicular technology. Let's connect!</p>
-<a class="btn fill" href="#work">Read the work</a><a class="btn" href="#contact">Get in touch</a>
-
-<figure>
-</figure>
+<div class="hero-kicker mono"><span class="status"></span> Mechatronics · Software · Embedded systems</div>
+<h1>VALERIA<br><span class="accent">GARDUÑO</span><br>MERCADO.</h1>
+<p class="hero-lead">Mechatronics Engineering student who writes software to automate data, testing and measurement, with hands-on machine learning and embedded systems experience.</p>
+<p class="hero-sub">From C# and Python automation to neural networks running on hardware, I build systems I can test, document and explain. I'm looking for a software engineering internship (30 hours per week).</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore selected work <span>↘</span></a><a class="btn secondary" href="#contact">Get in touch <span>↗</span></a></div>
+<div class="hero-note"><span>Based in Morelia, Mexico</span><span>Available 30 hours per week</span><span>English C1</span></div>
 </div>
-<div class="stats">
-<div><b>9th</b><span>semester, Mechatronics, Control</span></div>
-<div><b>C1</b><span>English, Cambridge certified</span></div>
-<div><b>Jan 2027</b><span>available for an internship</span></div>
+<div class="hero-visual" aria-label="Abstract technical illustration of a connected embedded system">
+<div class="visual-frame">
+<div class="visual-top mono"><span>FIG. 001 / SYSTEMS THINKING</span><span>VG—26</span></div>
+<svg class="circuit" viewBox="0 0 440 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#263fbb" stroke-width="2" opacity=".7"><path d="M30 110H115V175H180M260 60V130H340V210H405M25 300H100V250H165M250 355V300H330V260H410"/><path d="M60 45V85H145V115M375 35V100H300V145"/></g>
+<g fill="#263fbb"><circle cx="30" cy="110" r="5"/><circle cx="180" cy="175" r="5"/><circle cx="405" cy="210" r="5"/><circle cx="25" cy="300" r="5"/><circle cx="165" cy="250" r="5"/><circle cx="410" cy="260" r="5"/></g>
+<rect x="135" y="125" width="170" height="170" rx="8" fill="#f5f4ef" stroke="#171918" stroke-width="2"/>
+<rect x="155" y="145" width="130" height="130" rx="3" fill="#d95735"/>
+<g stroke="#f5f4ef" stroke-width="2"><path d="M170 165H270M170 180H245M170 195H260M170 210H230M170 225H260M170 240H245"/></g>
+<g stroke="#171918" stroke-width="2"><path d="M118 150H135M118 175H135M118 200H135M118 225H135M118 250H135M305 150H322M305 175H322M305 200H322M305 225H322M305 250H322"/></g>
+<circle cx="220" cy="210" r="27" stroke="#f5f4ef" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M220 194V226M204 210H236" stroke="#f5f4ef" stroke-width="2"/>
+<g fill="#d95735"><circle cx="375" cy="35" r="8"/><circle cx="60" cy="45" r="8"/></g>
+</svg>
+<div class="visual-caption">Code → hardware → measurable systems</div>
+</div>
+<div class="float-chip chip-a">Build / test / iterate</div><div class="float-chip chip-b">Curiosity in motion ↗</div>
+</div>
+<div class="scroll mono">Scroll to explore</div>
 </div>
 
-<section id="work">
-<div class="head"><h2>Selected Works</h2></div>
+<section id="about"><div class="wrap">
+<div class="section-head reveal"><h2>About me</h2><p>A practical, curious engineer who enjoys moving between disciplines to solve real technical problems.</p></div>
+<div class="about-grid reveal"><p class="about-statement">I connect <em>software, electronics and data</em> to turn technical ideas into systems that can be tested, understood and improved.</p><p class="about-text">I'm a final-year Mechatronics Engineering student at Instituto Tecnológico de Morelia (active student). I write software in Python, C# and C/C++ that automates data acquisition, processing and validation. In my machine learning course I train neural networks and regression models and run them on hardware. I did research in Colombia, led a team to first place at InnovaTecNM, and I like methodical debugging and clear documentation. I'm looking for a software engineering internship in development, testing and automation, with 30 hours per week available.</p></div>
+<div class="facts reveal"><div class="fact"><strong>1st Place</strong><span>InnovaTecNM · ALBA project</span></div><div class="fact"><strong>Colombia</strong><span>International research internship</span></div><div class="fact"><strong>Jul 2027</strong><span>Expected graduation</span></div></div>
+</div></section>
 
-<article class="ex">
-<img src="alba.jpeg" alt="Photo of the alba project" width="500" height="400" style="border: 3px solid #000000;">
-<div>
-<div class="kicker">ALBA · Biomedical device</div>
-<h3>Portable breast cancer screening device</h3>
-<p>A non-invasive device that finds anomalies using electrical impedance tomography. I led a team of 5, ran the first tests in MATLAB, and colaborated in the development of of the C# interface.</p>
-<ul class="tags"><li>MATLAB</li><li>C#</li><li>SolidWorks</li><li>EIT</li></ul>
-<a class="btn fill" href="alba.html">Open case file</a>
+<section id="skills"><div class="wrap">
+<div class="section-head reveal"><h2>Technical toolkit</h2><p>Tools and methods I have used in coursework, research and project development — demonstrated in the case studies below.</p></div>
+<div class="skills-grid">
+<div class="skill reveal"><span class="n">01 / SOFTWARE</span><h3>Programming</h3><p>Python · C# · C/C++ · MATLAB<br>Scripting, data analysis and automation</p></div>
+<div class="skill reveal"><span class="n">02 / INTELLIGENCE</span><h3>AI & Machine Learning</h3><p>Artificial neural networks · scikit-learn · linear and non-linear regression · activation functions · data collection and cleaning</p></div>
+<div class="skill reveal"><span class="n">03 / DATA</span><h3>Databases & Cloud</h3><p>MongoDB · NoSQL schema design · data ingestion · Google Colab</p></div>
+<div class="skill reveal"><span class="n">04 / EMBEDDED</span><h3>Microcontrollers & buses</h3><p>ESP32 · ATmega · I2C · SPI · UART · CAN</p></div>
+<div class="skill reveal"><span class="n">05 / VALIDATION</span><h3>Testing & debugging</h3><p>Test execution · bug reporting · root-cause analysis · oscilloscope · vector network analyzer · DAQ</p></div>
+<div class="skill reveal"><span class="n">06 / WORKFLOW</span><h3>Engineering practice</h3><p>Git / GitHub · version control · technical documentation · Agile (Santander Open Academy)</p></div>
+<div class="skill reveal"><span class="n">07 / DESIGN</span><h3>PCB & electronics design</h3><p>PCB design · ECAD · Proteus · power and signal-conditioning stages</p></div>
+<div class="skill reveal"><span class="n">08 / LANGUAGES</span><h3>Communication</h3><p>Spanish — Native · English — C1 · German — A2</p></div>
+<div class="skill reveal"><span class="n">09 / MECHANICAL</span><h3>3D design & printing</h3><p>SolidWorks (CSWP) · 3D-printed parts · mechanical design integrated with sensors and electronics</p></div>
 </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head reveal"><h2>Selected projects</h2><p>Three substantial projects, with an emphasis on my contribution, the engineering process and documented outcomes.</p></div>
+<div class="project-list">
+<article class="project reveal">
+<div class="project-visual"><span class="visual-tag">01 / Biomedical engineering</span>
+<img src="ALBA.jpg" alt="ALBA portable system for early breast cancer detection" loading="lazy"></div>
+<div class="project-content"><div class="project-meta"><span>Biomedical / Embedded / Software</span><span>Case 01</span></div><h3>ALBA — Portable system for early breast cancer detection</h3><p>Contributed to a portable system using bioimpedance measurements. The challenge involved coordinating automated data acquisition, embedded control and measurement validation across hardware and software.</p>
+<div class="case-grid"><div class="case"><b>My role</b><span>Co-developed C# control software, ATmega firmware and MATLAB validation scripts; led the team and documented design and test results.</span></div><div class="case"><b>Process</b><span>Automated communication with a NanoVNA, tested real-time data exchange, validated the multiplexer PCB and debugged signal issues.</span></div><div class="case"><b>Tools</b><span>C# · C · MATLAB · ATmega · NanoVNA · laboratory instruments</span></div><div class="case"><b>Documented outcome</b><span>First place at InnovaTecNM. Measurement integrity was checked in real time.</span></div></div>
+<div class="tools"><span>Embedded C</span><span>C#</span><span>MATLAB</span><span>Testing</span><span>Bioimpedance</span></div><a class="result" href="ICTI_Formato_Extenso_ALBA.pdf" target="_blank" rel="noopener noreferrer">1st place — InnovaTecNM · Read the paper ↗</a></div>
 </article>
 
-<article class="ex">
-<img src="gripper1.jpg" alt="Photo of the alba project" width="500" height="400" style="border: 3px solid #000000;">
-<div>
-<div class="kicker">Gripper</div>
-<h3>Tomato ripeness gripper</h3>
-<p>A gripper that measures the electrical impedance of a tomato. I redesigned an earlier prototype and wrote the codee in C++ for an esp32: force sensors on the ADC, motor control with PWM, and impedance readings from an AD5933 over I2C.</p>
-<ul class="tags"><li>C</li><li>STM32</li><li>I2C</li><li>AD5933</li><li>Machine learning</li></ul>
-<a class="btn fill" href="garra.html">Open case file</a>
-</div>
+<article class="project reveal">
+<div class="project-visual"><span class="visual-tag">02 / Machine learning</span>
+<svg viewBox="0 0 360 250" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Illustration of a neural network"><g stroke="#263fbb" stroke-width="2"><path d="M75 75L175 55L280 75M75 75L175 125L280 75M75 75L175 195L280 75M75 175L175 55L280 175M75 175L175 125L280 175M75 175L175 195L280 175"/></g><g fill="#d95735" stroke="#171918" stroke-width="2"><circle cx="75" cy="75" r="19"/><circle cx="75" cy="175" r="19"/><circle cx="175" cy="55" r="19"/><circle cx="175" cy="125" r="19"/><circle cx="175" cy="195" r="19"/><circle cx="280" cy="75" r="19"/><circle cx="280" cy="175" r="19"/></g><g fill="#f5f4ef"><circle cx="75" cy="75" r="5"/><circle cx="75" cy="175" r="5"/><circle cx="175" cy="55" r="5"/><circle cx="175" cy="125" r="5"/><circle cx="175" cy="195" r="5"/><circle cx="280" cy="75" r="5"/><circle cx="280" cy="175" r="5"/></g></svg></div>
+<div class="project-content"><div class="project-meta"><span>Artificial intelligence / Coursework</span><span>Case 02</span></div><h3>Machine learning models on embedded hardware</h3><p>Course projects from my AI / machine learning class, where I train models and run them on embedded hardware.</p>
+<div class="case-grid"><div class="case"><b>My role</b><span>Built and trained artificial neural networks and linear and non-linear regression models with scikit-learn.</span></div><div class="case"><b>Process</b><span>Collected and cleaned the training data, compared several activation functions and evaluated the models.</span></div><div class="case"><b>Tools</b><span>Python · scikit-learn · Google Colab · embedded hardware</span></div><div class="case"><b>Documented outcome</b><span>Trained models implemented on embedded hardware. Code available on GitHub.</span></div></div>
+<div class="tools"><span>Python</span><span>scikit-learn</span><span>ANN</span><span>Regression</span><span>Embedded ML</span></div><a class="result" href="https://github.com/YOUR-USER/YOUR-REPO" target="_blank" rel="noopener noreferrer">View code on GitHub ↗</a></div>
 </article>
 
-
-<article class="ex">
-<img src="robotics.png" alt="Photo of the alba project" width="500" height="400" style="border: 3px solid #000000;">
-<div>
-<div class="kicker">Robotics</div>
-<h3>Robotics Coursework</h3>
-<p>NMy training in industrial robotics bridges control theory and practical automation using Epson RC+ and SPEL+. I am learning to design and deploy automated tasks for SCARA and 6-DOF robots—focusing on kinematics, PID trajectory control, digital I/O synchronization, and vision system integration to build high-precision, end-to-end mechatronic solutions.</p>
-<ul class="tags"><li>SPEL+</li><li>EPSON</li><li>Automation</li></ul>
-<a class="btn fill" href="school.html">Open case file</a>
-</div>
+<article class="project reveal">
+<div class="project-visual"><span class="visual-tag">03 / Research & prototyping</span>
+<img src="GRIPPER.jpg" alt="Instrumented gripper for tomato ripeness evaluation" loading="lazy"></div>
+<div class="project-content"><div class="project-meta"><span>Embedded / PCB / Product integration</span><span>Case 03</span></div><h3>Instrumented gripper for tomato ripeness evaluation</h3><p>Designed and integrated an ESP32-based sensing and control system with custom electronics and 3D-printed mechanics for a research prototype.</p>
+<div class="case-grid"><div class="case"><b>My role</b><span>Designed the PCB and implemented the grip control loop with force-sensor reading.</span></div><div class="case"><b>Process</b><span>Developed power and signal-conditioning stages, integrated sensors and mechanics, and troubleshot system integration.</span></div><div class="case"><b>Tools</b><span>ESP32 · PCB design · SolidWorks · force sensor · bioimpedance circuit</span></div><div class="case"><b>Documented outcome</b><span>Calibrated and characterized a bioimpedance circuit against a reference impedance meter to verify measurement accuracy.</span></div></div>
+<div class="tools"><span>ESP32</span><span>PCB</span><span>SolidWorks</span><span>Sensors</span><span>Prototyping</span></div><a class="result" href="https://github.com/YOUR-USER/YOUR-GRIPPER-REPO" target="_blank" rel="noopener noreferrer">View part designs on GitHub ↗</a></div>
 </article>
-
-<section id="stack">
-<div class="head"><h2>Skills</h2></div>
-<div class="tw"><table>
-<thead><tr><th>Substance</th><th>Code</th><th>Detected</th><th>Finding</th></tr></thead>
-<tbody>
-<tr><td>C / STM32</td><td>C</td><td>In projects</td><td>Primary tool</td></tr>
-<tr><td>Python</td><td>PY</td><td>Most days</td><td>Primary tool</td></tr>
-<tr><td>MATLAB</td><td>MAT</td><td>In projects</td><td>Comfortable</td></tr>
-<tr><td>C#</td><td>CS</td><td>In projects</td><td>Comfortable</td></tr>
-<tr><td>MongoDB / PostgreSQL</td><td>DB</td><td>In projects</td><td>Comfortable</td></tr>
-<tr><td>Control (PID, state space)</td><td>PID</td><td>In coursework</td><td>Specialty</td></tr>
-<tr><td>SolidWorks</td><td>CAD</td><td>In projects</td><td>Comfortable</td></tr>
-<tr><td>C++</td><td>CPP</td><td>Reviewing</td><td>Trace amount</td></tr>
-<tr><td>PLCs / Factory IO</td><td>PLC</td><td>In coursework</td><td>Learning</td></tr>
-</tbody></table></div>
-</section>
-
-
-</form>
-<section id="contact">
-<div class="desk">
-<h3>Mail</h3><p><a href="mailto:valegarduno82@hotmail.com">valegarduno82@hotmail.com</a></p>
-<h3>Number</h3><p>+52 443 182 3801</p>
-<h3>LinkedIn</h3><p><a href="mailto:https://www.linkedin.com/in/valeria-gardu%C3%B1o-mercado/">Valeria Garduño Mercado</a></p>
-
 </div>
-</div>
-</section>
-<footer>© 2026 The Valeria Garduño Times. All rights reserved. Printed in Morelia.</footer>
-</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="section-head reveal"><h2>Experience</h2><p>Research collaboration, reproducible workflows and data architecture.</p></div>
+<div class="experience-grid reveal"><div class="exp-date">June — July 2026<br>Envigado, Colombia</div><div class="exp-main"><h3>International Research Internship</h3><div class="place">Universidad de Envigado</div><p>Contributed to an automated machine-learning data pipeline and data-management architecture for satellite telemetry and sensor data.</p><ul><li>Connected Google Colab, MongoDB and GitHub in an automated ML data workflow.</li><li>Supported a MongoDB NoSQL architecture for data ingestion, storage and management.</li><li>Used version control to keep scripts traceable and reproducible; collaborated with an international research team and documented the work.</li></ul></div></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="section-head reveal"><h2>Education & credentials</h2><p>The academic foundation behind my software, electronics and systems work.</p></div>
+<div class="education-grid reveal"><div class="edu-title">Learning by building.<br><span style="color:var(--accent)">Improving by testing.</span></div><div><div class="edu-item"><small>Expected graduation · July 2027</small><strong>Instituto Tecnológico de Morelia</strong><p>B.Eng. in Mechatronics Engineering · Final year · Active student · Currently taking: Artificial Intelligence / Machine Learning</p></div><div class="edu-item"><small>2025</small><strong>Project Management & Agile Fundamentals</strong><p>Santander Open Academy</p></div></div></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div class="section-head reveal"><h2>Let's connect</h2><p>Open to software engineering internships (30 hours per week), R&D opportunities and technical collaborations.</p></div>
+<div class="contact-layout reveal"><div><h3 class="contact-title">Have a technical<br>challenge?<br><span>Let's talk.</span></h3><a class="btn" style="border-color:#f5f4ef;color:#f5f4ef" href="mailto:valegarduno82@hotmail.com">Email me ↗</a></div>
+<div class="contact-links"><a href="https://github.com/YOUR-USER" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span>↗</span></a><a href="mailto:valegarduno82@hotmail.com"><span>valegarduno82@hotmail.com</span><span>↗</span></a><a href="https://www.linkedin.com/in/valeria-gardu%C3%B1o-mercado" target="_blank" rel="noopener noreferrer"><span>LinkedIn profile</span><span>↗</span></a><a href="#" onclick="copyEmail(event)"><span>Copy email address</span><span id="copy-label">COPY +</span></a><a href="Valeria_Garduno_Mercado_CV.pdf" download><span>Download CV · PDF</span><span>↓</span></a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Valeria Garduño Mercado</span><span>Mechatronics · Software · Embedded systems</span><a href="#top">Back to top ↑</a></div></footer>
 <script>
-document.getElementById('date').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
-var s=encodeURIComponent(document.getElementById('s').value||'Message from the portfolio'),
-b=encodeURIComponent(document.getElementById('m').value+'\n\n'+document.getElementById('n').value);
-window.location.href='mailto:valegarduno82@hotmail.com?subject='+s+'&body='+b;});
+const observer=new IntersectionObserver(items=>items.forEach(item=>{if(item.isIntersecting){item.target.classList.add('in');observer.unobserve(item.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+function copyEmail(e){e.preventDefault();navigator.clipboard?.writeText('valegarduno82@hotmail.com').then(()=>{document.getElementById('copy-label').textContent='COPIED ✓'}).catch(()=>{window.location.href='mailto:valegarduno82@hotmail.com'})}
 </script>
-</body>
-</html>
+</body></html>
